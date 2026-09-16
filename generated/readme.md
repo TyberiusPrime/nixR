@@ -2,9 +2,9 @@
  | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 2026-05-06 | 4.6.0 | 3.23 | 25.11 | 2381 | 916 | 423 | 23830 | [1533](filtered_2026-05-06.md) | Release +1week. Experimental packages should now be included.
 2026-04-29 | 4.6.0 | 3.23 | 25.11 | 2378 | 916 | 4 | 23961 | [1705](filtered_2026-04-29.md) | Initial release date. Often missing experimental packages
-2026-04-28 | 4.5.3 | 3.22 | 25.11 | 2300 | 916 | 433 | 23944 | [1665](filtered_2026-04-28.md) | Final date of this bioconductor release
-2025-11-06 | 4.5.2 | 3.22 | 25.5 | 2246 | 914 | 426 | 23245 | [2163](filtered_2025-11-06.md) | Release +1week. Experimental packages should now be included.
-2025-10-30 | 4.5.1 | 3.22 | 25.5 | 2244 | 913 | 63 | 23211 | [2256](filtered_2025-10-30.md) | Initial release date. Often missing experimental packages
+2026-04-28 | 4.5.3 | 3.22 | 25.11 | 2300 | 916 | 433 | 23944 | [1664](filtered_2026-04-28.md) | Final date of this bioconductor release
+2025-11-06 | 4.5.2 | 3.22 | 25.5 | 2247 | 914 | 426 | 23245 | [2168](filtered_2025-11-06.md) | Release +1week. Experimental packages should now be included.
+2025-10-30 | 4.5.1 | 3.22 | 25.5 | 2245 | 913 | 63 | 23211 | [2261](filtered_2025-10-30.md) | Initial release date. Often missing experimental packages
 2025-10-29 | 4.5.1 | 3.21 | 25.5 | 2310 | 917 | 431 | 23201 | [2231](filtered_2025-10-29.md) | Final date of this bioconductor release
 2025-04-23 | 4.5.0 | 3.21 | 24.11 | 2308 | 916 | 418 | 22572 | [403](filtered_2025-04-23.md) | Release +1week. Experimental packages should now be included.
 2025-04-16 | 4.5.0 | 3.21 | 24.11 | 2308 | 916 | 3 | 22550 | [541](filtered_2025-04-16.md) | Initial release date. Often missing experimental packages

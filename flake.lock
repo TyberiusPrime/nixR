@@ -310,6 +310,22 @@
         "type": "github"
       }
     },
+    "nixpkgs_26_05": {
+      "locked": {
+        "lastModified": 1780145889,
+        "narHash": "sha256-md0zn0RnwNvPyASas1yG5YUuwQ4ALA6ucL50l0DvqCo=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "8c50a710ddca43d7a530fb805ad55bde8d0141c5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "26.05",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "import-cargo": "import-cargo",
@@ -330,7 +346,8 @@
         "nixpkgs_24_05": "nixpkgs_24_05",
         "nixpkgs_24_11": "nixpkgs_24_11",
         "nixpkgs_25_05": "nixpkgs_25_05",
-        "nixpkgs_25_11": "nixpkgs_25_11"
+        "nixpkgs_25_11": "nixpkgs_25_11",
+        "nixpkgs_26_05": "nixpkgs_26_05"
       }
     }
   },

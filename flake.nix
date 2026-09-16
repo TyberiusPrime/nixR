@@ -490,8 +490,8 @@
           pkgs = nix-pkgs."25.11";
         in
         R_by_date {
-          date = "2026-04-28";
-          r_pkg_names = [ "hdf5r" ];
+          date = "2025-10-30";
+          r_pkg_names = [ "EnhancedVolcano" ];
         };
 
       # debug_set = R_by_date {
